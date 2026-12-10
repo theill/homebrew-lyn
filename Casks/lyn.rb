@@ -10,7 +10,7 @@ cask "lyn" do
   desc "Quiet, quick terminal"
   homepage "https://github.com/theill/lyn"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Lyn.app"
 
